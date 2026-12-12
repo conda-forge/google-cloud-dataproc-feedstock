@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-dataproc
-  version: "5.34.0"
+  version: "5.35.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/google_cloud_dataproc-${{ version }}.tar.gz
-  sha256: d8aa238fdd6d10b704aa9fd13821b4f89cd86e63f729e43ffdeb9ef19a38abe9
+  sha256: eb3ed85e62fb297e24484cdfe29ef69a9a31e994d690904fcfb65d4b952a6b2c
 
 build:
   number: 0
